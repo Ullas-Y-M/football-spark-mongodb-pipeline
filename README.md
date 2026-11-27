@@ -44,3 +44,8 @@ tests/        # Tests
 - Event fields vary by event type.
 - Important nested fields include team, player, position, location, and event-specific objects such as pass or shot.
 - The pipeline will preserve raw records and create separate cleaned records.
+## MongoDB Collections
+
+- `raw_matches`: 64 FIFA World Cup 2022 match documents
+- `raw_events`: 234,637 nested event documents
+- Raw data is preserved unchanged; cleaned data will be written to separate collections.
