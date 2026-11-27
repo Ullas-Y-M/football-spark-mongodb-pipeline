@@ -28,3 +28,19 @@ docs/         # Documentation and report assets
 notebooks/    # Exploratory work
 src/          # Pipeline source code
 tests/        # Tests
+## Selected Dataset
+
+- Source: StatsBomb Open Data
+- Competition: FIFA World Cup
+- Season: 2022
+- Competition ID: `43`
+- Season ID: `106`
+- Matches: `64`
+- Raw format: nested JSON event records
+
+## Initial Data Observations
+
+- A match contains thousands of event records.
+- Event fields vary by event type.
+- Important nested fields include team, player, position, location, and event-specific objects such as pass or shot.
+- The pipeline will preserve raw records and create separate cleaned records.
