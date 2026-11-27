@@ -49,3 +49,7 @@ tests/        # Tests
 - `raw_matches`: 64 FIFA World Cup 2022 match documents
 - `raw_events`: 234,637 nested event documents
 - Raw data is preserved unchanged; cleaned data will be written to separate collections.
+## Processing Scopes
+
+- MongoDB raw-ingestion scope: FIFA World Cup 2022, 64 matches and 234,637 events.
+- PySpark profiling scope: complete StatsBomb Open Data event corpus, 14,874,171 events.
