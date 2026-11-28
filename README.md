@@ -55,3 +55,4 @@ tests/        # Tests
 - PySpark profiling scope: complete StatsBomb Open Data event corpus, 14,874,171 events.
 - [x] Data-quality rules implemented
 - [x] Cleaned Parquet dataset created
+- `clean_events`: 234,637 flattened and quality-checked World Cup 2022 events.
