@@ -53,3 +53,5 @@ tests/        # Tests
 
 - MongoDB raw-ingestion scope: FIFA World Cup 2022, 64 matches and 234,637 events.
 - PySpark profiling scope: complete StatsBomb Open Data event corpus, 14,874,171 events.
+- [x] Data-quality rules implemented
+- [x] Cleaned Parquet dataset created

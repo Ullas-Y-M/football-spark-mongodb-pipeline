@@ -35,3 +35,10 @@ Events with invalid coordinates will be flagged. Their original values remain av
 - Missing event types: 0
 - Missing teams: 0
 - Invalid pitch coordinates: 381
+## FIFA World Cup 2022 Cleaning Results
+
+- Raw events: 234,637
+- Cleaned events: 234,637
+- Quarantined events: 0
+- Invalid coordinates: 0
+- Cleaned output format: Parquet
