@@ -65,3 +65,12 @@ The pipeline generates team and player summaries as Parquet and CSV files.
 - Kylian Mbappé was the top scorer with 8 goals.
 - Lionel Messi scored 7 goals.
 - Penalty-shootout events are excluded from official tournament statistics.
+## Visualizations
+
+### Top Teams: Goals vs Expected Goals
+
+![Top teams by goals and expected goals](docs/figures/team_goals_vs_xg.png)
+
+### Top Goal Scorers
+
+![Top goal scorers](docs/figures/top_goal_scorers.png)
