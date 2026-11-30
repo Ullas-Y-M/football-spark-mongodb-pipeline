@@ -56,3 +56,12 @@ tests/        # Tests
 - [x] Data-quality rules implemented
 - [x] Cleaned Parquet dataset created
 - `clean_events`: 234,637 flattened and quality-checked World Cup 2022 events.
+## Analysis Outputs
+
+The pipeline generates team and player summaries as Parquet and CSV files.
+
+- France scored 16 official tournament goals.
+- Argentina scored 15 official tournament goals.
+- Kylian Mbappé was the top scorer with 8 goals.
+- Lionel Messi scored 7 goals.
+- Penalty-shootout events are excluded from official tournament statistics.

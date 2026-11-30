@@ -42,3 +42,6 @@ Events with invalid coordinates will be flagged. Their original values remain av
 - Quarantined events: 0
 - Invalid coordinates: 0
 - Cleaned output format: Parquet
+## Tournament Statistics Rule
+
+Penalty-shootout events use `period = 5`. They are excluded from official goal, shot, expected-goal, and player-scoring statistics. Normal time and extra time use periods 1 through 4 and remain included.

@@ -60,6 +60,22 @@ flattened_events = raw_events.select(
     F.col("position.name").alias("position_name"),
     F.col("possession"),
     F.col("duration"),
+        F.col("pass.recipient.id").alias("pass_recipient_id"),
+    F.col("pass.recipient.name").alias("pass_recipient_name"),
+    F.col("pass.length").alias("pass_length"),
+    F.col("pass.outcome.name").alias("pass_outcome"),
+    F.when(
+        (F.col("type.name") == "Pass")
+        & F.col("pass.outcome.name").isNull(),
+        F.lit(True),
+    ).otherwise(F.lit(False)).alias("is_completed_pass"),
+    F.col("shot.outcome.name").alias("shot_outcome"),
+    F.col("shot.statsbomb_xg").alias("shot_xg"),
+    F.col("shot.type.name").alias("shot_type"),
+    F.when(
+        F.col("shot.outcome.name") == "Goal",
+        F.lit(True),
+    ).otherwise(F.lit(False)).alias("is_goal"),
     F.col("location").alias("raw_location"),
     F.col("location")[0].alias("raw_location_x"),
     F.col("location")[1].alias("raw_location_y"),
